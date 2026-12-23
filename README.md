@@ -8,13 +8,19 @@
 
 ## 安装
 
-从 GitHub 安装（需要仓库读取权限）：
+从 npm 安装：
+
+```sh
+pi install npm:@oldflag2333333/pi-schedule-wakeup
+```
+
+也可以从 GitHub 安装（需要仓库读取权限）：
 
 ```sh
 pi install git:github.com/oldflag2333333/pi-schedule-wakeup
 ```
 
-也可以在本地仓库根目录执行 `pi install "$PWD"`。两种方式任选一种。如果之前使用单文件版，请先移走 `~/.pi/agent/extensions/schedule-wakeup.ts`，避免重复注册。在已打开的 Pi 会话里执行 `/reload` 生效。
+本地开发可在仓库根目录执行 `pi install "$PWD"`。只保留一种安装方式。如果之前使用单文件版，请先移走 `~/.pi/agent/extensions/schedule-wakeup.ts`，避免重复注册。在已打开的 Pi 会话里执行 `/reload` 生效。
 
 ## 使用
 

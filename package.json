@@ -1,7 +1,7 @@
 {
-  "name": "pi-schedule-wakeup",
+  "name": "@oldflag2333333/pi-schedule-wakeup",
   "version": "0.1.0",
-  "private": true,
+  "files": ["src/index.ts"],
   "type": "module",
   "description": "Schedule one-shot follow-up turns in the current Pi session.",
   "repository": {
@@ -15,7 +15,8 @@
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "typecheck": "tsc --noEmit",
-    "check": "npm run typecheck && npm test"
+    "check": "npm run typecheck && npm test",
+    "prepublishOnly": "npm run check"
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*",
